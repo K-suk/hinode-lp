@@ -1,0 +1,255 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720">
+  <defs>
+    <style>
+      .line{fill:none;stroke:#151515;stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+      .thin{fill:none;stroke:#151515;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+      .red{fill:#e74b35}
+      .gold{fill:#f7b647}
+      .cream{fill:#fff7e8}
+      .ink{fill:#151515}
+      .white{fill:#fff}
+    </style>
+    <g id="cat-face">
+      <circle class="white" cx="60" cy="58" r="26"/>
+      <path class="line" d="M36 47 27 29 48 38M84 47 93 29 72 38M35 62c6 16 44 18 51 0"/>
+      <path class="thin" d="M49 55h.1M71 55h.1M58 63l-6 5M62 63l6 5M39 67H18M40 75H21M81 67h21M80 75h18"/>
+      <circle class="red" cx="43" cy="68" r="5"/>
+      <circle class="red" cx="77" cy="68" r="5"/>
+    </g>
+  </defs>
+
+  <g transform="translate(0 0)">
+    <use href="#cat-face"/>
+    <path class="line" d="M62 87c2 16-6 25-20 24M73 87c10 17 22 19 31 7"/>
+    <path class="gold" d="M20 23c9 11 16 23 15 41-1 19-8 31-19 43 27-12 45-28 48-53 3-27-17-43-44-31Z"/>
+    <path class="line" d="M20 23c9 11 16 23 15 41-1 19-8 31-19 43 27-12 45-28 48-53 3-27-17-43-44-31ZM27 38c13 11 22 22 25 34"/>
+  </g>
+
+  <g transform="translate(120 0)">
+    <use href="#cat-face"/>
+    <path class="line" d="M27 83c-8-6-13-12-13-20M91 83c9-6 14-12 14-20"/>
+    <rect class="gold" x="72" y="20" width="22" height="34" rx="5"/>
+    <path class="line" d="M73 29h20M73 54h20M84 20v-8"/>
+    <path class="thin" d="M17 38c-4-7-10-11-16-13M102 38c5-7 11-11 18-13"/>
+  </g>
+
+  <g transform="translate(240 0)">
+    <use href="#cat-face"/>
+    <path class="line" d="M24 87c-10 5-18 2-21-7M88 88c17-15 21-34 8-44-9-7-22 0-23 13"/>
+    <circle class="red" cx="66" cy="87" r="18"/>
+    <path class="line" d="M50 87c5-8 26-8 32 0M60 76l-9-14M71 76l10-14"/>
+  </g>
+
+  <g transform="translate(360 0)">
+    <use href="#cat-face"/>
+    <path class="line" d="M30 93c20 12 40 12 60 0M23 91h74"/>
+    <path class="thin" d="M43 24c13-9 25-9 36 0"/>
+  </g>
+
+  <g transform="translate(480 0)">
+    <use href="#cat-face"/>
+    <path class="line" d="M32 91c10 12 45 13 58 0"/>
+    <path class="line" d="M25 61c-14-10-7-26 7-18M86 62c17-12 26-3 19 11"/>
+    <path class="line" d="M89 32l14-15M102 17l9 8"/>
+    <rect class="ink" x="90" y="34" width="16" height="42" rx="5"/>
+    <path class="thin" d="M91 45h14"/>
+  </g>
+
+  <g transform="translate(600 0)">
+    <use href="#cat-face"/>
+    <rect class="gold" x="13" y="27" width="20" height="31" rx="5"/>
+    <rect class="gold" x="88" y="27" width="20" height="31" rx="5"/>
+    <path class="line" d="M14 36h18M89 36h18M23 27v-8M98 27v-8M30 85c11 20 50 21 62 0"/>
+    <path class="thin" d="M28 16c-6-8-14-10-22-8M92 16c6-8 14-10 22-8"/>
+  </g>
+
+  <g transform="translate(0 120)">
+    <rect class="line" x="32" y="31" width="56" height="56" rx="5"/>
+    <path class="line" d="M28 31h64M40 20h40M43 87l-9 17M77 87l9 17M47 51h26M47 66h26"/>
+    <circle class="gold" cx="47" cy="96" r="5"/>
+    <circle class="gold" cx="73" cy="96" r="5"/>
+  </g>
+
+  <g transform="translate(120 120)">
+    <circle class="line" cx="60" cy="60" r="39"/>
+    <path class="line" d="M60 32v30l22 13"/>
+    <path class="thin" d="M60 16v10M60 94v10M16 60h10M94 60h10"/>
+  </g>
+
+  <g transform="translate(240 120)">
+    <rect class="gold" x="35" y="45" width="43" height="42" rx="8"/>
+    <path class="line" d="M35 54h43v33H35zM78 57c19-2 20 25 0 25M44 45c-7-14 3-19 0-30M58 45c-7-14 3-19 0-30M72 45c-7-14 3-19 0-30"/>
+  </g>
+
+  <g transform="translate(360 120)">
+    <circle class="gold" cx="31" cy="54" r="12"/>
+    <circle class="gold" cx="60" cy="45" r="12"/>
+    <circle class="gold" cx="89" cy="54" r="12"/>
+    <path class="line" d="M17 100c0-18 9-29 22-29s22 11 22 29M44 100c0-19 7-35 16-35s16 16 16 35M59 100c0-18 9-29 22-29s22 11 22 29"/>
+  </g>
+
+  <g transform="translate(480 120)">
+    <path class="line" d="M20 88h80M30 88V50h60v38M23 50h74M38 50V35h11v15M57 50V28h11v22M76 50V39h11v11"/>
+    <circle class="gold" cx="42" cy="73" r="6"/>
+    <circle class="gold" cx="60" cy="73" r="6"/>
+    <circle class="gold" cx="78" cy="73" r="6"/>
+  </g>
+
+  <g transform="translate(600 120)">
+    <path class="line" d="M22 96V48h22v48M44 96V24h32v72M76 96V58h22v38"/>
+    <path class="gold" d="M58 35h9v9h-9zM58 55h9v9h-9zM82 70h9v23h-9z"/>
+    <path class="thin" d="M103 82c11-14 4-31-11-31"/>
+  </g>
+
+  <g transform="translate(0 240)">
+    <rect class="gold" x="22" y="45" width="22" height="40" rx="6" transform="rotate(-15 33 65)"/>
+    <rect class="gold" x="75" y="45" width="22" height="40" rx="6" transform="rotate(15 86 65)"/>
+    <path class="line" d="M45 50 74 79M73 50 45 79M27 35c-8-8-14-11-22-10M92 35c8-8 14-11 22-10"/>
+    <path class="thin" d="M58 21v-9M48 25l-7-10M72 25l7-10"/>
+  </g>
+
+  <g transform="translate(120 240)">
+    <path class="line" d="M23 76h74M28 76c5-24 14-36 32-36s27 12 32 36"/>
+    <circle class="red" cx="48" cy="39" r="7"/>
+    <circle class="red" cx="72" cy="39" r="7"/>
+    <path class="line" d="M60 18v22M53 18h14M37 76v14M83 76v14"/>
+  </g>
+
+  <g transform="translate(240 240)">
+    <path class="line" d="M34 35c13 40 27 53 54 55l9-15"/>
+    <path class="line" d="M37 35 24 50c-10 12 23 50 35 39l14-13"/>
+    <path class="thin" d="M79 30c15 7 24 17 28 33M93 20c15 10 23 22 27 37"/>
+    <path class="red" d="M88 41c10 5 16 12 19 22"/>
+  </g>
+
+  <g transform="translate(360 240)">
+    <path class="line" d="M31 89h58V31M31 89 91 29"/>
+    <path class="line" d="M57 31h32v32"/>
+    <path class="gold" d="M76 29h15v15L47 88 36 77Z"/>
+  </g>
+
+  <g transform="translate(480 240)">
+    <path class="line" d="M48 22h24v63H48zM42 85h36"/>
+    <path class="line" d="M75 70c22-10 32 0 27 18-8 10-25 8-30-6"/>
+    <path class="gold" d="M54 40h12v31H54zM84 74c9-4 16 0 14 8-3 6-12 5-15-2z"/>
+  </g>
+
+  <g transform="translate(600 240)">
+    <path class="red" d="M24 78c10-30 62-30 72 0Z"/>
+    <path class="line" d="M18 82h84M26 95h68M60 20v20M30 31l10 16M90 31 80 47M18 55l17 7M102 55l-17 7"/>
+  </g>
+
+  <g transform="translate(0 360)">
+    <rect class="white" x="34" y="20" width="52" height="80" rx="18"/>
+    <circle class="red" cx="60" cy="60" r="13"/>
+    <path class="line" d="M34 33c16-10 36-10 52 0M34 88c16 10 36 10 52 0M34 20h52v80H34zM60 12v8M60 100v8"/>
+  </g>
+
+  <g transform="translate(120 360)">
+    <rect class="white" x="34" y="20" width="52" height="80" rx="18"/>
+    <path class="line" d="M34 20h52v80H34zM60 12v8M60 100v8"/>
+    <text x="60" y="70" text-anchor="middle" font-family="serif" font-size="24" font-weight="700">ひの</text>
+  </g>
+
+  <g transform="translate(240 360)">
+    <circle class="thin" cx="60" cy="60" r="36"/>
+    <circle class="thin" cx="60" cy="60" r="43" stroke="#e74b35"/>
+    <text x="60" y="69" text-anchor="middle" font-family="serif" font-size="28" font-weight="700">ひの</text>
+  </g>
+
+  <g transform="translate(360 360)">
+    <path class="line" d="M18 36h84M24 36v50M42 36v50M60 36v50M78 36v50M96 36v50"/>
+    <path class="thin" d="M24 86c7-7 11-7 18 0 7-7 11-7 18 0 7-7 11-7 18 0 7-7 11-7 18 0"/>
+    <path class="red" d="M52 72c2-13 14-13 16 0Z"/>
+  </g>
+
+  <g transform="translate(480 360)">
+    <path class="line" d="M28 31c0 31-12 47-8 68h80c-4-21-8-37-8-68"/>
+    <ellipse class="gold" cx="40" cy="56" rx="13" ry="25"/>
+    <ellipse class="gold" cx="80" cy="56" rx="13" ry="25"/>
+    <path class="thin" d="M27 31c24-13 42-13 66 0M40 31v49M80 31v49"/>
+  </g>
+
+  <g transform="translate(600 360)">
+    <circle class="thin" cx="60" cy="60" r="36"/>
+    <text x="60" y="69" text-anchor="middle" font-family="serif" font-size="28" font-weight="700">ひの</text>
+    <path class="line" d="M60 12v18M60 90v18M18 60h18M84 60h18M29 29l12 12M91 29 79 41M29 91l12-12M91 91 79 79"/>
+  </g>
+
+  <g transform="translate(0 480)">
+    <use href="#cat-face"/>
+    <path class="line" d="M32 88c7 19 47 21 58 0"/>
+    <rect class="gold" x="79" y="50" width="24" height="28" rx="6"/>
+    <path class="line" d="M78 63h25M32 92c-18 0-22 15-7 21M86 92c19 0 22 15 6 21"/>
+  </g>
+
+  <g transform="translate(120 480)">
+    <use href="#cat-face"/>
+    <path class="red" d="M70 83c25-18 37-20 43-9 6 12-16 30-42 26Z"/>
+    <path class="line" d="M70 83c25-18 37-20 43-9 6 12-16 30-42 26M75 88c10 0 17 4 21 12"/>
+  </g>
+
+  <g transform="translate(240 480)">
+    <use href="#cat-face"/>
+    <circle class="red" cx="60" cy="92" r="22"/>
+    <text x="60" y="99" text-anchor="middle" font-family="serif" font-size="16" font-weight="700">福</text>
+    <path class="line" d="M38 105c-13 5-25 2-30-8M82 105c13 5 25 2 30-8"/>
+  </g>
+
+  <g transform="translate(360 480)">
+    <use href="#cat-face"/>
+    <path class="line" d="M36 90c-3 14 8 23 20 11M84 90c7 16-3 27-17 16"/>
+    <path class="line" d="M80 18 98 5M85 13l12 11M83 88 107 66"/>
+    <circle class="gold" cx="95" cy="74" r="7"/>
+  </g>
+
+  <g transform="translate(480 480)">
+    <use href="#cat-face"/>
+    <path class="line" d="M27 92c24 21 61 15 75-15-33 2-58 7-75 15Z"/>
+    <path class="thin" d="M38 97c11-11 25-15 42-16"/>
+  </g>
+
+  <g transform="translate(600 480)">
+    <use href="#cat-face" x="-12"/>
+    <use href="#cat-face" x="30"/>
+    <path class="line" d="M25 91c7 10 21 9 28 0M68 91c7 10 21 9 28 0"/>
+    <path class="thin" d="M15 20c-8-8-14-9-20-7M106 20c8-8 14-9 20-7"/>
+  </g>
+
+  <g transform="translate(0 600)">
+    <path class="line" d="M19 46h82v33H19zM32 79l-15 21M88 79l15 21M29 46l-12-19M91 46l12-19"/>
+    <path class="gold" d="M23 50h74v24H23z"/>
+  </g>
+
+  <g transform="translate(120 600)">
+    <circle class="thin" cx="41" cy="57" r="12"/>
+    <circle class="thin" cx="79" cy="57" r="12"/>
+    <path class="line" d="M29 92h62M31 91c0-18 8-29 20-29M89 91c0-18-8-29-20-29"/>
+    <rect class="gold" x="50" y="70" width="20" height="18" rx="4"/>
+    <path class="line" d="M52 70h16"/>
+  </g>
+
+  <g transform="translate(240 600)">
+    <circle class="line" cx="60" cy="60" r="38"/>
+    <path class="line" d="M49 47c2-14 24-13 24 2 0 13-15 13-15 24"/>
+    <circle class="ink" cx="60" cy="85" r="4"/>
+  </g>
+
+  <g transform="translate(360 600)">
+    <path class="red" d="M60 16c-22 0-37 16-37 36 0 28 37 56 37 56s37-28 37-56c0-20-15-36-37-36Z"/>
+    <circle class="cream" cx="60" cy="52" r="13"/>
+    <path class="line" d="M28 107h64"/>
+  </g>
+
+  <g transform="translate(480 600)">
+    <path class="line" d="M38 21h44M60 21v9M28 30h64v72H28z"/>
+    <text x="60" y="73" text-anchor="middle" font-family="serif" font-size="24" font-weight="700">ひの</text>
+    <path class="gold" d="M32 34h56v9H32z"/>
+  </g>
+
+  <g transform="translate(600 600)">
+    <path class="line" d="M18 36h84M24 36v50M48 36v50M72 36v50M96 36v50"/>
+    <path class="thin" d="M24 86c10-9 14-9 24 0 10-9 14-9 24 0 10-9 14-9 24 0"/>
+    <path class="red" d="M50 72c3-15 17-15 20 0Z"/>
+  </g>
+</svg>
